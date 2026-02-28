@@ -1,0 +1,77 @@
+<html>
+<head>
+<title>jquery</title>
+<style>
+#box1
+{
+background-color:pink;
+padding:10px;
+margin:=10px;
+border:2px dotted;
+margin-bottom:50px;
+}
+#box2
+{
+background-color:green;
+padding:10px;
+border:2px solid;
+margin-bottom:50px;
+}
+#box3
+{
+background-color:yellow;
+padding:10px;
+border:2px dotted;
+margin-bottom:50px;
+}
+#box4
+{
+background-color:purple;
+padding;10px;
+border:2px solid;
+margin-bottom:50px;
+}
+#box5
+{
+background-color:aqua;
+padding;10px;
+border:2px dotted;
+}
+</style>
+</head>
+<body>
+<script src="jquery.js"></script>
+<script>
+$(document).ready(function (){
+$("#box1").click(function(){
+$("#box1").css("background-color","skyblue");
+});
+});
+$(document).ready(function(){
+$("#box2").dblclick(function(){
+$("#box2").css("background-color","yellow");
+});
+});
+$(document).ready(function(){
+$("#box3").mouseenter(function(){
+$("#box3").css("background-color","pink");
+});
+});
+$(document).ready(function(){
+$("#box4").mouseleave(function(){
+$("#box4").css("background-color","orange");
+});
+});
+$(document).ready(function(){
+$("#box5").contextmenu(function(){
+$("#box5").css("background-color","red");
+});
+});
+</script>
+<div id="box1"> <h1><marquee>CLICK METHODE</marquee></h1></div>
+<div id="box2"> <h1><marquee>dbl click methode</marquee></h1></div>
+<div id="box3"> <h1><marquee>MOUSE ENTER METHODE</marquee></h1></div>
+<div id="box4"> <h1><marquee>MOUSE LEAVE METHODE</marquee></h1></div>
+<div id="box5"> <h1><marquee> CONTEXT MENUE</marquee></h1><div>
+</body>
+</html>
